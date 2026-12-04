@@ -7,7 +7,7 @@ ____
 
 art dump... i dont draw ch often (or draw in general)
 
-<img src="https://file.garden/aI99Y_92ODronQq5/Fi.jpg" width="100" length="100"> <img src="https://file.garden/aI99Y_92ODronQq5/1000187760%20(2).jpg" width="135" length="100">
+<img src="https://file.garden/aI99Y_92ODronQq5/Fi.jpg" width="100" length="100"> <img src="https://file.garden/aI99Y_92ODronQq5/1000187760%20(2).jpg" width="135" length="100"> <img src="https://file.garden/aI99Y_92ODronQq5/sovfin1.jpg" width="135" length="100">
 
 ㅤ
 ㅤ
